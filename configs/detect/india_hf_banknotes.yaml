@@ -1,0 +1,19 @@
+path: data/raw/public_sources/india_hf
+train: images/train
+val: images/valid
+test: images/test
+nc: 12
+names:
+  0: "INDIA_10_NEW"
+  1: "INDIA_10_OLD"
+  2: "INDIA_5"
+  3: "INDIA_20_OLD"
+  4: "INDIA_20_NEW"
+  5: "INDIA_50_NEW"
+  6: "INDIA_50_OLD"
+  7: "INDIA_100_OLD"
+  8: "INDIA_100_NEW"
+  9: "INDIA_200_NEW"
+  10: "INDIA_500_NEW"
+  11: "INDIA_2000_NEW"
+

@@ -1,0 +1,57 @@
+version: 1
+task: country_classification
+target_column: country_code
+output_root: data/classify/international_country_public
+copy_mode: hardlink
+seed: 42
+skip_missing: true
+default_split_ratios:
+  train: 0.8
+  val: 0.1
+  test: 0.1
+global_max_per_target_per_split: 2500
+datasets:
+  - name: bangladesh_github
+    enabled: true
+    kind: image_folder
+    root: data/raw/public_sources/bangladesh_github/Training
+    layout: class_only
+    folder_map_csv: configs/labels/bangladesh_github_folder_map.csv
+    max_per_target_per_split: 1800
+
+  - name: indonesia_github
+    enabled: true
+    kind: image_folder
+    root: data/raw/public_sources/indonesia_github
+    layout: class_only
+    exclude_dirs:
+      - idr_mix
+      - test
+    folder_map_csv: configs/labels/indonesia_github_folder_map.csv
+    max_per_target_per_split: 2200
+
+  - name: saudi_hf
+    enabled: true
+    kind: image_folder
+    root: data/raw/public_sources/saudi_hf/Images Dataset
+    layout: class_only
+    folder_map_csv: configs/labels/saudi_hf_folder_map.csv
+    max_per_target_per_split: 1200
+
+  - name: thailand_hf
+    enabled: true
+    kind: image_folder
+    root: data/raw/public_sources/thailand_hf
+    layout: split_class
+    split_dir_map:
+      train: training
+      val: validation
+    folder_map_csv: configs/labels/thailand_hf_folder_map.csv
+    max_per_target_per_split: 800
+
+  - name: india_hf
+    enabled: true
+    kind: yolo_detection
+    dataset_yaml: configs/detect/india_hf_banknotes.yaml
+    label_map_csv: configs/labels/india_hf_label_map.csv
+    max_per_target_per_split: 2200

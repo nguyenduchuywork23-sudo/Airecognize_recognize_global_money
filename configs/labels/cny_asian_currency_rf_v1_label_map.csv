@@ -1,0 +1,4 @@
+class_id,source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,front_back,issue_version,condition,source_dataset,country_label,country_denom_label
+3,chinese yuan - 100,China,CHN,Renminbi yuan,CNY,100,note,unknown,unknown,unknown,cny_asian_currency_rf_v1,CHN,CHN_100
+4,chinese yuan - 20,China,CHN,Renminbi yuan,CNY,20,note,unknown,unknown,unknown,cny_asian_currency_rf_v1,CHN,CHN_20
+5,chinese yuan - 50,China,CHN,Renminbi yuan,CNY,50,note,unknown,unknown,unknown,cny_asian_currency_rf_v1,CHN,CHN_50

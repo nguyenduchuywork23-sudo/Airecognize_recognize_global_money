@@ -1,0 +1,7 @@
+class_id,source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,front_back,issue_version,condition,source_dataset,country_label,country_denom_label
+16,Real -1 USD,United States,USA,United States dollar,USD,1,note,unknown,unknown,unknown,usd_universe_currency_rf_v2,USA,USA_1
+17,Real -10 USD,United States,USA,United States dollar,USD,10,note,unknown,unknown,unknown,usd_universe_currency_rf_v2,USA,USA_10
+18,Real -100 USD,United States,USA,United States dollar,USD,100,note,unknown,unknown,unknown,usd_universe_currency_rf_v2,USA,USA_100
+19,Real -20 USD,United States,USA,United States dollar,USD,20,note,unknown,unknown,unknown,usd_universe_currency_rf_v2,USA,USA_20
+20,Real -5 USD,United States,USA,United States dollar,USD,5,note,unknown,unknown,unknown,usd_universe_currency_rf_v2,USA,USA_5
+21,Real -50 USD,United States,USA,United States dollar,USD,50,note,unknown,unknown,unknown,usd_universe_currency_rf_v2,USA,USA_50

@@ -1,0 +1,20 @@
+path: data/raw/public_sources/usd_bills_dataset_rf_v4
+train: train/images
+val: valid/images
+test: test/images
+nc: 14
+names:
+  0: "1-USD"
+  1: "10-USD"
+  2: "100-PHP"
+  3: "100-USD"
+  4: "1000-PHP"
+  5: "1000-PHP-NEW"
+  6: "2-USD"
+  7: "20-PHP"
+  8: "20-USD"
+  9: "200-PHP"
+  10: "5-USD"
+  11: "50-PHP"
+  12: "50-USD"
+  13: "500-PHP"

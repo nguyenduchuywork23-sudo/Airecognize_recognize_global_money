@@ -1,0 +1,10 @@
+class_id,source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,front_back,issue_version,condition,source_dataset,country_label,country_denom_label
+0,1000,Vietnam,VNM,Vietnamese dong,VND,1000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_1000
+1,10000,Vietnam,VNM,Vietnamese dong,VND,10000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_10000
+2,100000,Vietnam,VNM,Vietnamese dong,VND,100000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_100000
+3,2000,Vietnam,VNM,Vietnamese dong,VND,2000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_2000
+4,20000,Vietnam,VNM,Vietnamese dong,VND,20000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_20000
+5,200000,Vietnam,VNM,Vietnamese dong,VND,200000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_200000
+6,5000,Vietnam,VNM,Vietnamese dong,VND,5000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_5000
+7,50000,Vietnam,VNM,Vietnamese dong,VND,50000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_50000
+8,500000,Vietnam,VNM,Vietnamese dong,VND,500000,note,unknown,unknown,unknown,vnm_money_rf_v1,VNM,VNM_500000

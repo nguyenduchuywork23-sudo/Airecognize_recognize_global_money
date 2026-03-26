@@ -1,0 +1,21 @@
+path: data/raw/public_sources/rub_moneycount_detector_rf_v1
+train: train/images
+val: valid/images
+test: test/images
+nc: 15
+names:
+  0: "1 kopeck"
+  1: "1 ruble"
+  2: "10 kopecks"
+  3: "10 rubles"
+  4: "100 rubles"
+  5: "1000 rubles"
+  6: "2 rubles"
+  7: "200 rubles"
+  8: "2000 rubles"
+  9: "5 kopecks"
+  10: "5 rubles"
+  11: "50 kopecks"
+  12: "50 rubles"
+  13: "500 rubles"
+  14: "5000 rubles"

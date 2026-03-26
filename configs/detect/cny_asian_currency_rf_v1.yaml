@@ -1,0 +1,21 @@
+path: data/raw/public_sources/cny_asian_currency_rf_v1
+train: train/images
+val: valid/images
+test: test/images
+nc: 15
+names:
+  0: "cambodian riel - 1-000"
+  1: "cambodian riel - 100"
+  2: "cambodian riel - 5-000"
+  3: "chinese yuan - 100"
+  4: "chinese yuan - 20"
+  5: "chinese yuan - 50"
+  6: "japanese yen - 1-000"
+  7: "japanese yen - 10-000"
+  8: "japanese yen - 5-000"
+  9: "south korean won - 1-000"
+  10: "south korean won - 10-000"
+  11: "south korean won - 5-000"
+  12: "thai baht - 100"
+  13: "thai baht - 20"
+  14: "thai baht - 50"

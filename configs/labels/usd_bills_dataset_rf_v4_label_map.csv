@@ -1,0 +1,8 @@
+class_id,source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,front_back,issue_version,condition,source_dataset,country_label,country_denom_label
+0,1-USD,United States,USA,United States dollar,USD,1,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_1
+1,10-USD,United States,USA,United States dollar,USD,10,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_10
+3,100-USD,United States,USA,United States dollar,USD,100,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_100
+6,2-USD,United States,USA,United States dollar,USD,2,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_2
+8,20-USD,United States,USA,United States dollar,USD,20,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_20
+10,5-USD,United States,USA,United States dollar,USD,5,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_5
+12,50-USD,United States,USA,United States dollar,USD,50,note,unknown,unknown,unknown,usd_bills_dataset_rf_v4,USA,USA_50

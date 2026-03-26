@@ -1,0 +1,11 @@
+source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,source_dataset,country_label,country_denom_label
+1,Bangladesh,BGD,Bangladeshi taka,BDT,1,note,bangladesh_github,BGD,BGD_1
+2,Bangladesh,BGD,Bangladeshi taka,BDT,2,note,bangladesh_github,BGD,BGD_2
+5,Bangladesh,BGD,Bangladeshi taka,BDT,5,note,bangladesh_github,BGD,BGD_5
+10,Bangladesh,BGD,Bangladeshi taka,BDT,10,note,bangladesh_github,BGD,BGD_10
+20,Bangladesh,BGD,Bangladeshi taka,BDT,20,note,bangladesh_github,BGD,BGD_20
+50,Bangladesh,BGD,Bangladeshi taka,BDT,50,note,bangladesh_github,BGD,BGD_50
+100,Bangladesh,BGD,Bangladeshi taka,BDT,100,note,bangladesh_github,BGD,BGD_100
+500,Bangladesh,BGD,Bangladeshi taka,BDT,500,note,bangladesh_github,BGD,BGD_500
+1000,Bangladesh,BGD,Bangladeshi taka,BDT,1000,note,bangladesh_github,BGD,BGD_1000
+

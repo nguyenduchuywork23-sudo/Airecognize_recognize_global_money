@@ -1,0 +1,16 @@
+class_id,source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,front_back,issue_version,condition,source_dataset,country_label,country_denom_label
+0,1 kopeck,Russia,RUS,Russian ruble,RUB,0.01,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_0.01
+1,1 ruble,Russia,RUS,Russian ruble,RUB,1,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_1
+2,10 kopecks,Russia,RUS,Russian ruble,RUB,0.10,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_0.10
+3,10 rubles,Russia,RUS,Russian ruble,RUB,10,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_10
+4,100 rubles,Russia,RUS,Russian ruble,RUB,100,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_100
+5,1000 rubles,Russia,RUS,Russian ruble,RUB,1000,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_1000
+6,2 rubles,Russia,RUS,Russian ruble,RUB,2,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_2
+7,200 rubles,Russia,RUS,Russian ruble,RUB,200,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_200
+8,2000 rubles,Russia,RUS,Russian ruble,RUB,2000,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_2000
+9,5 kopecks,Russia,RUS,Russian ruble,RUB,0.05,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_0.05
+10,5 rubles,Russia,RUS,Russian ruble,RUB,5,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_5
+11,50 kopecks,Russia,RUS,Russian ruble,RUB,0.50,coin,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_0.50
+12,50 rubles,Russia,RUS,Russian ruble,RUB,50,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_50
+13,500 rubles,Russia,RUS,Russian ruble,RUB,500,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_500
+14,5000 rubles,Russia,RUS,Russian ruble,RUB,5000,note,unknown,unknown,unknown,rub_moneycount_detector_rf_v1,RUS,RUS_5000

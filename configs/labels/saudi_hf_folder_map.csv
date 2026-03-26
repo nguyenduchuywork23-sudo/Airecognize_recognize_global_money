@@ -1,0 +1,9 @@
+source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,source_dataset,country_label,country_denom_label
+5 SR,Saudi Arabia,SAU,Saudi riyal,SAR,5,note,saudi_hf,SAU,SAU_5
+5 SR Poly,Saudi Arabia,SAU,Saudi riyal,SAR,5,note,saudi_hf,SAU,SAU_5
+10 SR,Saudi Arabia,SAU,Saudi riyal,SAR,10,note,saudi_hf,SAU,SAU_10
+50 SR,Saudi Arabia,SAU,Saudi riyal,SAR,50,note,saudi_hf,SAU,SAU_50
+100 SR,Saudi Arabia,SAU,Saudi riyal,SAR,100,note,saudi_hf,SAU,SAU_100
+200 SR,Saudi Arabia,SAU,Saudi riyal,SAR,200,note,saudi_hf,SAU,SAU_200
+500 SR,Saudi Arabia,SAU,Saudi riyal,SAR,500,note,saudi_hf,SAU,SAU_500
+

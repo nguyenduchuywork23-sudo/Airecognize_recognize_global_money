@@ -1,0 +1,65 @@
+version: 1
+task: country_classification
+target_column: country_code
+output_root: data/classify/international_country
+copy_mode: copy
+seed: 42
+skip_missing: true
+default_split_ratios:
+  train: 0.8
+  val: 0.1
+  test: 0.1
+global_max_per_target_per_split: 12000
+datasets:
+  - name: vnd_local
+    enabled: true
+    kind: yolo_detection
+    dataset_yaml: configs/detect/vnd_banknotes.yaml
+    label_map_csv: configs/labels/vnd_label_map.csv
+    max_per_target_per_split: 4000
+
+  - name: india_thailand
+    enabled: false
+    kind: yolo_detection
+    dataset_yaml: data/detect/india_thailand/dataset.yaml
+    label_map_csv: configs/labels/india_thailand_label_map.csv
+    max_per_target_per_split: 4000
+
+  - name: bangladesh_diverse
+    enabled: false
+    kind: image_folder
+    root: data/raw/bangladesh_diverse
+    layout: class_only
+    folder_map_csv: configs/labels/bangladesh_folder_map.csv
+    max_per_target_per_split: 6000
+
+  - name: kazakhstan_detection
+    enabled: false
+    kind: yolo_detection
+    dataset_yaml: data/detect/kazakhstan/dataset.yaml
+    label_map_csv: configs/labels/kazakhstan_label_map.csv
+    max_per_target_per_split: 4000
+
+  - name: yemen_recognition
+    enabled: false
+    kind: image_folder
+    root: data/raw/yemen_recognition
+    layout: class_only
+    folder_map_csv: configs/labels/yemen_folder_map.csv
+    max_per_target_per_split: 4000
+
+  - name: ethiopia_detection
+    enabled: false
+    kind: yolo_detection
+    dataset_yaml: data/detect/ethiopia/dataset.yaml
+    label_map_csv: configs/labels/ethiopia_label_map.csv
+    max_per_target_per_split: 4000
+
+  - name: world_coins
+    enabled: false
+    kind: image_folder
+    root: data/raw/world_coins
+    layout: class_only
+    folder_map_csv: configs/labels/world_coins_folder_map.csv
+    max_per_target_per_split: 5000
+

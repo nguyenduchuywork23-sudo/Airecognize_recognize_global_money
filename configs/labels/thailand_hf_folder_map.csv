@@ -1,0 +1,7 @@
+source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,source_dataset,country_label,country_denom_label
+20,Thailand,THA,Thai baht,THB,20,note,thailand_hf,THA,THA_20
+50,Thailand,THA,Thai baht,THB,50,note,thailand_hf,THA,THA_50
+100,Thailand,THA,Thai baht,THB,100,note,thailand_hf,THA,THA_100
+500,Thailand,THA,Thai baht,THB,500,note,thailand_hf,THA,THA_500
+1000,Thailand,THA,Thai baht,THB,1000,note,thailand_hf,THA,THA_1000
+

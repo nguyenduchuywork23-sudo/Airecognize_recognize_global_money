@@ -1,0 +1,14 @@
+class_id,source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,front_back,issue_version,condition,source_dataset,country_label,country_denom_label
+0,INDIA_10_NEW,India,IND,Indian rupee,INR,10,note,unknown,new,unknown,india_hf,IND,IND_10
+1,INDIA_10_OLD,India,IND,Indian rupee,INR,10,note,unknown,old,unknown,india_hf,IND,IND_10
+2,INDIA_5,India,IND,Indian rupee,INR,5,note,unknown,unknown,unknown,india_hf,IND,IND_5
+3,INDIA_20_OLD,India,IND,Indian rupee,INR,20,note,unknown,old,unknown,india_hf,IND,IND_20
+4,INDIA_20_NEW,India,IND,Indian rupee,INR,20,note,unknown,new,unknown,india_hf,IND,IND_20
+5,INDIA_50_NEW,India,IND,Indian rupee,INR,50,note,unknown,new,unknown,india_hf,IND,IND_50
+6,INDIA_50_OLD,India,IND,Indian rupee,INR,50,note,unknown,old,unknown,india_hf,IND,IND_50
+7,INDIA_100_OLD,India,IND,Indian rupee,INR,100,note,unknown,old,unknown,india_hf,IND,IND_100
+8,INDIA_100_NEW,India,IND,Indian rupee,INR,100,note,unknown,new,unknown,india_hf,IND,IND_100
+9,INDIA_200_NEW,India,IND,Indian rupee,INR,200,note,unknown,new,unknown,india_hf,IND,IND_200
+10,INDIA_500_NEW,India,IND,Indian rupee,INR,500,note,unknown,new,unknown,india_hf,IND,IND_500
+11,INDIA_2000_NEW,India,IND,Indian rupee,INR,2000,note,unknown,new,unknown,india_hf,IND,IND_2000
+

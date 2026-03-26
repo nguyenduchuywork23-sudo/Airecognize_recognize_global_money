@@ -1,0 +1,9 @@
+source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,source_dataset,country_label,country_denom_label
+idr_1000,Indonesia,IDN,Indonesian rupiah,IDR,1000,note,indonesia_github,IDN,IDN_1000
+idr_2000,Indonesia,IDN,Indonesian rupiah,IDR,2000,note,indonesia_github,IDN,IDN_2000
+idr_5000,Indonesia,IDN,Indonesian rupiah,IDR,5000,note,indonesia_github,IDN,IDN_5000
+idr_10000,Indonesia,IDN,Indonesian rupiah,IDR,10000,note,indonesia_github,IDN,IDN_10000
+idr_20000,Indonesia,IDN,Indonesian rupiah,IDR,20000,note,indonesia_github,IDN,IDN_20000
+idr_50000,Indonesia,IDN,Indonesian rupiah,IDR,50000,note,indonesia_github,IDN,IDN_50000
+idr_100000,Indonesia,IDN,Indonesian rupiah,IDR,100000,note,indonesia_github,IDN,IDN_100000
+

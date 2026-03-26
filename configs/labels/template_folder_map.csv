@@ -1,0 +1,3 @@
+source_class_name,country,country_code,currency_name,currency_code,denomination,note_or_coin,source_dataset,country_label,country_denom_label
+folder_name,Exampleland,EXM,Example Currency,EXC,10,note,example_dataset,EXM,EXM_10
+

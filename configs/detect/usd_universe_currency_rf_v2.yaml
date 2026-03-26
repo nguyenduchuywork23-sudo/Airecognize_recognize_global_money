@@ -1,0 +1,28 @@
+path: data/raw/public_sources/usd_universe_currency_rf_v2
+train: train/images
+val: valid/images
+test: test/images
+nc: 22
+names:
+  0: "Fake"
+  1: "Real - 0.25 pound"
+  2: "Real - 0.25 pound m"
+  3: "Real - 0.50 pound"
+  4: "Real - 0.50 pound m"
+  5: "Real - 1 Egp"
+  6: "Real - 1 Egp m"
+  7: "Real - 10 Egp"
+  8: "Real - 10 Egp new"
+  9: "Real - 100 Egp"
+  10: "Real - 20 Egp"
+  11: "Real - 20 pounds"
+  12: "Real - 200 Egp"
+  13: "Real - 5 Egp"
+  14: "Real - 50 Egp"
+  15: "Real - 50 pounds"
+  16: "Real -1 USD"
+  17: "Real -10 USD"
+  18: "Real -100 USD"
+  19: "Real -20 USD"
+  20: "Real -5 USD"
+  21: "Real -50 USD"
